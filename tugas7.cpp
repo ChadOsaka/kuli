@@ -1,47 +1,48 @@
 #include <stdio.h>
 
-int main() {
-    int TOMCAT[3][3], FOXBAT[3][3], BOTH[3][3], i, j; 
+int main(){
+    int A[3][3], B[3][3], C[3][3], i, j; 
 
-    // ini tomcat matriks
+    
     for(i = 0; i < 3; i++) {
-        for(j = 0; j < 3; j++) {
-            printf("Masukkan nilai Matriks Tomcat [%i][%i]: ", i, j); scanf("%i", &TOMCAT[i][j]);
+        for(j = 0; j < 2; j++) {
+            printf("Masukkan nilai Matriks Alpha [%i][%i]: ", i, j); scanf("%i", &A[i][j]);
         }
     }
 
-    // ini foxbat matriks
+  
     for(i = 0; i < 3; i++) {
-        for(j = 0; j < 4; j++) {
-            printf("Masukkan nilai Matriks Foxbat [%i][%i]: ", i, j); scanf("%i", &FOXBAT[i][j]);
+        for(j = 0; j < 2; j++) {
+            printf("Masukkan nilai Matriks Bravo [%i][%i]: ", i, j); scanf("%i", &B[i][j]);
         }
     }
 
-    // Print dis TOMCAT
-    printf("matriks Tomcat\n");
+    
+    printf("matriks Alpha\n");
     for(i = 0; i < 3; i++) {
-        for(j = 0; j < 3; j++) {
-            printf("%6i", TOMCAT[i][j]);
-        }
-        printf("\n\n");
-    }
-
-    // Print dis FOXBAT
-    printf("matriks Foxbat\n");
-    for(i = 0; i < 3; i++) {
-        for(j = 0; j < 3; j++) {
-            printf("%6i", FOXBAT[i][j]);
+        for(j = 0; j < 2; j++) {
+            printf("%6i", A[i][j]);
         }
         printf("\n\n");
     }
 
-    // Print dis BOTH
-    printf("Hasil Tomcat + Foxbat\n");
+    
+    printf("matriks Bravo\n");
     for(i = 0; i < 3; i++) {
-        for(j = 0; j < 3; j++) {
-            BOTH[i][j] = TOMCAT[i][j] + FOXBAT[i][j];
-            printf("%6i", BOTH[i][j]);
+        for(j = 0; j < 2; j++) {
+            printf("%6i", B[i][j]);
         }
         printf("\n\n");
     }
+
+    
+    printf("Hasil Tomcat + Bravo\n");
+    for(i = 0; i < 3; i++) {
+        for(j = 0; j < 2; j++) {
+            C[i][j] = A[i][j] + B[i][j];
+            printf("%6i", C[i][j]);
+        }
+        printf("\n\n");
+    }
+    return 0;
 }
