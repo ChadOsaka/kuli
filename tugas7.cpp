@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(){
-    int A[3][3], B[3][3], C[3][3], i, j; 
+    int A[3][2], B[3][2], C[3][2], i, j; 
 
     
     for(i = 0; i < 3; i++) {
