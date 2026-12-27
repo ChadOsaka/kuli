@@ -1,17 +1,17 @@
-class SPV_sales:
+class SPV_sales: ##where we want the section
   regCount = 0 #reg is region
 
-  def __init__(self, benua, negara, kota, unit_terjual):
+  def __init__(self, benua, negara, kota, unit_terjual): ##nowe we make the data
     self.benua = benua
     self.negara = negara
     self.kota = kota
     self.unit_terjual = unit_terjual
     SPV_sales.regCount +=1
-  def displayCount(self):
+  def displayCount(self): ##where we want to show the data
     print ("Total Pegawai %d" % SPV_sales.regCount)
 
   def displaySPV_sales(self):
-    print ("Benua : ", self.benua, "Negara : ", self.negara, "Kota : ", self.kota, "Unit Yang Terjual :", self.unit_terjual)
+    print ("Benua : ", self.benua, "Negara : ", self.negara, "Kota : ", self.kota, "Unit Yang Terjual :", self.unit_terjual) ##now this part where we can call out the inputted data
 
 #WRECKED PRINT DATA
 reg1 = SPV_sales("Amerika", "Canada", "Toronto", 10000)
